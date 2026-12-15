@@ -1,4 +1,4 @@
-# InovEink 1.2.1
+# InovEink 1.2.2
 
 Firmware đọc sách viết mới cho **Metalio E-Ink 4 Plus** (ESP32-S31, màn e-ink 4.7" 684×1216), giao diện tiếng Việt.
 
