@@ -1,4 +1,4 @@
-# InovEink 1.1.2
+# InovEink 1.2.0
 
 Firmware đọc sách viết mới cho **Metalio E-Ink 4 Plus** (ESP32-S31, màn e-ink 4.7" 684×1216), giao diện tiếng Việt.
 
@@ -8,6 +8,7 @@ Firmware đọc sách viết mới cho **Metalio E-Ink 4 Plus** (ESP32-S31, màn
 - **Thư viện:** kệ sách có ảnh bìa và % đã đọc, sách mở gần nhất lên đầu, tìm theo tên sách và tác giả.
 - **Nghe sách:** đọc to bằng giọng tiếng Việt (vtts), nghe qua loa hoặc tai nghe Bluetooth.
 - **Đèn nền:** đèn trắng/ấm chỉnh theo cảm nhận của mắt, đèn ban đêm theo giờ, tự tắt khi không dùng.
+- **Cập nhật ngay trên máy:** Cài đặt → Máy → Cập nhật phần mềm. Tải bản mới qua Wi-Fi, hoặc chép `parts/InovEink.bin` vào thư mục gốc của thẻ nhớ. Bản mới lỗi thì máy tự quay về bản cũ.
 - **Tiện ích:** thống kê thời gian đọc và mục tiêu mỗi ngày, lịch âm, màn hình khóa có mã PIN, nút lật trang Bluetooth, chép sách qua USB.
 
 ## Cài đặt
@@ -18,10 +19,10 @@ Firmware đọc sách viết mới cho **Metalio E-Ink 4 Plus** (ESP32-S31, màn
 
 Sách `.epub` và `.txt` chép vào thẻ microSD, để ở thư mục nào cũng được.
 
-Trang cài đặt chỉ ghi bootloader, bảng phân vùng và ứng dụng. Vùng dữ liệu của hãng ở 0x9000 được giữ nguyên. **Không** dùng `erase-flash` và không ghi ảnh gộp từ địa chỉ 0x0. Tệp rời để tự nạp bằng esptool nằm trong `parts/`:
+Trang cài đặt chỉ ghi bootloader, bảng phân vùng, vùng chọn khe khởi động (otadata, ghi trống) và ứng dụng. Vùng dữ liệu của hãng ở 0x9000 được giữ nguyên. **Không** dùng `erase-flash` và không ghi ảnh gộp từ địa chỉ 0x0. Tệp rời để tự nạp bằng esptool nằm trong `parts/`:
 
 ```
-python -m esptool --chip esp32s31 -p COM5 -b 460800 write-flash --flash-mode keep --flash-freq keep --flash-size keep 0x2000 parts/bootloader.bin 0x8000 parts/partition-table.bin 0x10000 parts/InovEink.bin
+python -m esptool --chip esp32s31 -p COM5 -b 460800 write-flash --flash-mode keep --flash-freq keep --flash-size keep 0x2000 parts/bootloader.bin 0x8000 parts/partition-table.bin 0xd000 parts/ota_data_initial.bin 0x10000 parts/InovEink.bin
 ```
 
 ## Giấy phép
