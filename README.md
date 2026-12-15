@@ -1,9 +1,9 @@
-# InovEink 1.0.2
+# InovEink 1.0.3
 
 Firmware đọc sách viết mới cho **Metalio E-Ink 4 Plus** (ESP32-S31, màn e-ink 4.7" 684×1216), giao diện tiếng Việt.
 
 ## Tính năng
-- **Đọc sách:** EPUB và TXT, có mục lục. Chỉnh kiểu chữ, cỡ chữ, giãn dòng, lề, căn đều, độ đậm, tương phản, "tô đậm đầu từ" và 7 kiểu khung sách hoa văn quanh trang. Tự nhớ trang đang đọc.
+- **Đọc sách:** EPUB và TXT, có mục lục. Chỉnh kiểu chữ, cỡ chữ, giãn dòng, lề, căn đều, độ đậm, tương phản, "tô đậm đầu từ" và 7 kiểu khung sách hoa văn bao quanh màn hình. Tự nhớ trang đang đọc.
 - **Thư viện:** kệ sách có ảnh bìa và % đã đọc, sách mở gần nhất lên đầu, tìm theo tên sách và tác giả.
 - **Nghe sách:** đọc to bằng giọng tiếng Việt (vtts), nghe qua loa hoặc tai nghe Bluetooth.
 - **Đèn nền:** đèn trắng/ấm chỉnh theo cảm nhận của mắt, đèn ban đêm theo giờ, tự tắt khi không dùng.
