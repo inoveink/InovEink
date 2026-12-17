@@ -1,6 +1,6 @@
 {
-  "version": "1.5.10",
-  "size": 5591296,
-  "sha256": "bac933c63461edefe48ab76910caf1ab887600987e25b91f2b12e46db19dc66f",
+  "version": "1.5.11",
+  "size": 5591424,
+  "sha256": "ac4f5c2369d0df84b7107371f609615162ac97530d7933815fcefcd104ed54e1",
   "file": "parts/InovEink.bin"
 }
