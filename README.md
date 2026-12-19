@@ -1,4 +1,4 @@
-# InovEink 1.5.28
+# InovEink 1.5.29
 
 Firmware đọc sách viết mới cho **Metalio E-Ink 4 Plus** (ESP32-S31, màn e-ink 4.7" 684×1216), giao diện tiếng Việt.
 
@@ -7,7 +7,7 @@ Firmware đọc sách viết mới cho **Metalio E-Ink 4 Plus** (ESP32-S31, màn
 - **Giao diện:** 6 theme chọn trong Cài đặt → Giao diện: Style, Âm nhạc (máy nghe nhạc riêng), Cổ điển, Dashboard (tiện ích bật/tắt riêng từng cái), Truyện tranh, Thư phòng (sách đóng chỉ, giá sách).
 - **Thư viện:** kệ sách có ảnh bìa và % đã đọc, sách mở gần nhất lên đầu, tìm theo tên sách và tác giả.
 - **Nghe nhạc:** MP3, FLAC, WAV từ thẻ nhớ, theo bài hát, album và yêu thích. Phát qua loa, tai nghe Bluetooth hoặc DAC USB-C. DAC USB Audio 2.0 phát đúng tần số gốc đến 192 kHz/24-bit, tệp 32-bit đến 96 kHz. Chuyển bài nhỏ dần rồi lớn dần, không tạp âm.
-- **Nghe sách:** đọc to bằng giọng tiếng Việt (vtts), nghe qua loa hoặc tai nghe Bluetooth.
+- **Nghe sách:** đọc to bằng giọng tiếng Việt, nghe qua loa hoặc tai nghe Bluetooth. Có giọng riêng Quỳnh Anh và các giọng vtts, tải ngay trên máy: Cài đặt → Âm thanh → Nghe sách → Tải giọng đọc.
 - **Đèn nền:** đèn trắng/ấm chỉnh theo cảm nhận của mắt, đèn ban đêm theo giờ, tự tắt khi không dùng.
 - **Cập nhật ngay trên máy:** Cài đặt → Cập nhật phần mềm. Tải bản mới qua Wi-Fi, hoặc chép `parts/InovEink.bin` vào thư mục gốc của thẻ nhớ. Bản mới lỗi thì máy tự quay về bản cũ.
 - **Tiện ích:** thống kê thời gian đọc và mục tiêu mỗi ngày, lịch âm, màn hình khóa có mã PIN, nút lật trang Bluetooth, chép sách qua USB.
@@ -29,4 +29,5 @@ python -m esptool --chip esp32s31 -p COM5 -b 460800 write-flash --flash-mode kee
 ## Giấy phép
 - Driver phần cứng lấy từ CloudZao/Metalio-E-INK4-Plus (MIT), xem `LICENSE.CloudZao`.
 - Bộ đọc giọng vtts theo Apache-2.0, xem `LICENSE.vtts` và `NOTICE.vtts`.
+- Giọng Quỳnh Anh do InovEink tự huấn luyện từ âm thanh tạo bằng [VieNeu-TTS v3 Turbo](https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo) (Apache-2.0).
 - Font: xem `LICENSE.fonts.txt`.
