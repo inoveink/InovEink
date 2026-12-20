@@ -1,0 +1,9 @@
+InovEink voice "Thiện Minh" (inov-vi-thienminh-v1.itts)
+Licensed under the Apache License 2.0 (text: LICENSE-vtts.txt in this folder).
+
+AI-generated speech. A small model trained by InovEink on audio made with
+VieNeu-TTS v3 Turbo (preset voice "Thiện Minh"), Apache License 2.0:
+  https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo
+  https://github.com/pnnbao97/VieNeu-TTS
+which uses MOSS-Audio-Tokenizer-Nano (OpenMOSS-Team), Apache License 2.0:
+  https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano

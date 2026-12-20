@@ -8,6 +8,13 @@
    "sha256": "8c74d4841feaad734e5b0fb007517e87dea20b5934db1eca9343651b85f72a7f"
   },
   {
+   "file": "inov-vi-thienminh-v1.itts",
+   "label": "Thiện Minh",
+   "note": "Nam trầm, cần bản 1.5.29",
+   "size": 2157896,
+   "sha256": "ee5a592e9a01734652df215c285f7508572876ce74ca99d9d1b6b14721974f51"
+  },
+  {
    "file": "vtts-vien-nuen-s-v0.13.q8.vtts",
    "label": "Nữ Việt-Anh · nhẹ",
    "note": "Giọng nữ, đọc được cả từ tiếng Anh (nên dùng)",
