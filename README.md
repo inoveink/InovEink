@@ -1,4 +1,4 @@
-# InovEink 1.5.30
+# InovEink 1.5.32
 
 Firmware đọc sách viết mới cho **Metalio E-Ink 4 Plus** (ESP32-S31, màn e-ink 4.7" 684×1216), giao diện tiếng Việt.
 
@@ -10,7 +10,7 @@ Firmware đọc sách viết mới cho **Metalio E-Ink 4 Plus** (ESP32-S31, màn
 - **Nghe sách:** đọc to bằng giọng tiếng Việt, nghe qua loa hoặc tai nghe Bluetooth. Có hai giọng riêng Quỳnh Anh (nữ), Thiện Minh (nam trầm, kể chuyện) và các giọng vtts, tải ngay trên máy: Cài đặt → Âm thanh → Nghe sách → Tải giọng đọc.
 - **Đèn nền:** đèn trắng/ấm chỉnh theo cảm nhận của mắt, đèn ban đêm theo giờ, tự tắt khi không dùng.
 - **Cập nhật ngay trên máy:** Cài đặt → Cập nhật phần mềm. Tải bản mới qua Wi-Fi, hoặc chép `parts/InovEink.bin` vào thư mục gốc của thẻ nhớ. Bản mới lỗi thì máy tự quay về bản cũ.
-- **Tiện ích:** thống kê thời gian đọc và mục tiêu mỗi ngày, lịch âm, màn hình khóa có mã PIN, nút lật trang Bluetooth, chép sách qua USB.
+- **Tiện ích:** thống kê thời gian đọc và mục tiêu mỗi ngày, lịch âm, màn hình khóa có mã PIN, nút lật trang Bluetooth, chép sách qua USB hoặc qua Wi-Fi (Cài đặt → Kết nối → Chuyển sách qua Wi-Fi: mở địa chỉ hoặc quét mã QR trên máy, kéo thả sách vào trang web, xóa sách ngay trên trang). Giữ lâu bìa sách trong Thư viện để xóa sách.
 
 ## Cài đặt
 1. Mở **https://inoveink.github.io/InovEink/** bằng Chrome hoặc Edge trên máy tính.
